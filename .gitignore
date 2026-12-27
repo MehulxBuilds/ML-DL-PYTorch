@@ -1,5 +1,5 @@
 venv*
 .env*
 models*
-
+data*
 __pycache__/
